@@ -1,0 +1,4 @@
+interface:
+  display_name: "Felix · Role · 开发实现"
+  short_description: "按已确认契约实现功能或修复缺陷，同步调用方并提供验证方案"
+  default_prompt: "使用 $felix-role-developer 按以下需求和写入范围完成实现，检查调用方并提供验证步骤和已有结果。"

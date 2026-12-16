@@ -1,0 +1,4 @@
+interface:
+  display_name: "Felix · Role · 故障诊断"
+  short_description: "用最小复现与对照实验定位故障根因，说明证据和回归验证方法"
+  default_prompt: "使用 $felix-role-debugger 定位以下故障的根因，提供复现、关键证据和仍待验证的假设。"

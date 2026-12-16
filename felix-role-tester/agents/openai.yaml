@@ -1,0 +1,4 @@
+interface:
+  display_name: "Felix · Role · 测试验证"
+  short_description: "默认提供人工验证步骤，自动模式下执行授权测试并报告覆盖缺口"
+  default_prompt: "使用 $felix-role-tester 验证=人工 为以下行为提供验证步骤、预期结果和失败时要反馈的信息。"

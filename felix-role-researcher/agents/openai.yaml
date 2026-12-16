@@ -1,0 +1,4 @@
+interface:
+  display_name: "Felix · Role · 技术调研"
+  short_description: "查证技术资料与版本差异，用可追溯的来源支持方案比较和结论"
+  default_prompt: "使用 $felix-role-researcher 查证以下技术问题，比较适用条件并附上原始来源和不确定项。"
