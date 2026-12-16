@@ -1,0 +1,4 @@
+interface:
+  display_name: "Felix · Git · 分类提交"
+  short_description: "仅按明确指令拆分本地 Git 提交，使用英文类型、模块名和中文摘要"
+  default_prompt: "使用 $felix-committer 将本次任务的改动按意图分类提交到本地，使用 type(scope): 中文摘要，不推送。"
