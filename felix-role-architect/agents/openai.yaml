@@ -1,4 +1,0 @@
-interface:
-  display_name: "Felix · Role · 架构设计"
-  short_description: "梳理模块边界与接口契约，明确实现顺序、设计权衡和验收条件"
-  default_prompt: "使用 $felix-role-architect 依据以下目标设计模块边界和接口，列明依赖、决策点及验收方法。"

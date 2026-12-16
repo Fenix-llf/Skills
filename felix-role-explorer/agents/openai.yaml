@@ -1,4 +1,0 @@
-interface:
-  display_name: "Felix · Role · 代码探索"
-  short_description: "只读定位入口、调用链和依赖，给出可核验的证据和影响范围"
-  default_prompt: "使用 $felix-role-explorer 追踪指定功能从入口到实现和调用方的路径，标出证据及影响范围。"

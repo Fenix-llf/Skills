@@ -1,4 +1,0 @@
-interface:
-  display_name: "Felix · Role · 独立审查"
-  short_description: "对照原始需求只读审查集成结果，按风险排序并提供可复核的发现"
-  default_prompt: "使用 $felix-role-reviewer 对照原始要求独立审查以下变更，按风险排序报告有证据的问题。"
