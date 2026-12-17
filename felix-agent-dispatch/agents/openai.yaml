@@ -1,4 +1,4 @@
 interface:
   display_name: "Felix · Agent · 子 Agent 调度"
   short_description: "按任务难度分配角色和模型，协调并行工作、独立审查与最终验收"
-  default_prompt: "使用 $felix-agent-dispatch 难度=自动 验证=人工 调度子 Agent 完成以下任务，每次派发前说明角色、实际选用的模型、推理强度和分工，最后交付验证步骤和已有结果。"
+  default_prompt: "使用 $felix-agent-dispatch 难度=自动 验证=自动 完成以下任务。每次派发前说明角色、模型、推理强度和分工。汇报静态检查、编译和单元测试结果，部署验收由我完成。"
